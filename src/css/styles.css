@@ -1,0 +1,152 @@
+:root {
+  --accent: #f7b500;
+  --muted: #6b6b6b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  /* фон стал голубым градиентом */
+  background: linear-gradient(to top, #aee1f9, #ffffff);
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color: #222;
+}
+
+.game-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  margin: 0;
+  font-size: 20px;
+  color: var(--accent);
+  letter-spacing: 1px;
+}
+
+.stage {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 36px;
+}
+
+.clouds {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 140%;
+  max-width: 1600px;
+  opacity: 0.95;
+  pointer-events: none;
+}
+
+.cat {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 320px;
+  max-width: 38vw;
+  z-index: 5;
+}
+
+.coin-area {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 220px;
+  z-index: 6;
+}
+
+.coin-button {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+.coin-button img {
+  width: 140px;
+  height: 140px;
+  display: block;
+}
+
+.coindrop {
+  position: absolute;
+  top: -20px;
+  width: 220px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s linear;
+  z-index: 4;
+}
+
+.coindrop.show {
+  opacity: 1;
+}
+
+.scoreboard {
+  position: fixed;
+  top: 18px;
+  right: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 8px 12px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.score-icon {
+  width: 36px;
+  height: 36px;
+}
+
+.score {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.footer {
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-top: 1px solid #f1f1f1;
+}
+
+/* responsive tweaks */
+@media (max-width: 600px) {
+  .coin-button img {
+    width: 110px;
+    height: 110px;
+  }
+  .cat {
+    width: 200px;
+  }
+}

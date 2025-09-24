@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Cat Coin</title>
+<link rel="icon" href="assets/images/game-coin.png" />
+<link rel="stylesheet" href="src/css/styles.css" />
+</head>
+<body>
+<div class="game-root">
+<header class="topbar">
+<h1 class="logo">Cat Coin</h1>
+</header>
+
+
+<!-- облака сверху -->
+<img class="clouds" src="assets/images/clouds-loop.gif" alt="Облака" aria-hidden="true">
+
+
+<!-- основной игровой холст -->
+<main class="stage">
+<div class="coin-area">
+<button id="coinBtn" class="coin-button" aria-label="Кликни монетку">
+<img id="coinGif" src="assets/images/coin.gif" alt="монетка" />
+</button>
+
+
+<!-- падающие монеты, скрыты по умолчанию -->
+<img id="coindrop" class="coindrop" src="assets/images/coindrop.gif" alt="падение монет" aria-hidden="true">
+</div>
+
+
+<!-- котик внизу -->
+<img class="cat" src="assets/images/catorange.gif" alt="котик" />
+
+
+<!-- счётчик -->
+<div class="scoreboard">
+<img src="assets/images/coinss.png" alt="иконка монет" class="score-icon">
+<div id="score" class="score">0</div>
+</div>
+</main>
+
+
+<audio id="bgMusic" loop src="assets/sounds/happy_song_1.mp3"></audio>
+<audio id="coinSound" src="assets/sounds/coin.flac"></audio>
+
+
+
+</div>
+
+
+<script src="src/js/script.js"></script>
+</body>
+</html>
